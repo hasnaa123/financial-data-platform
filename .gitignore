@@ -1,0 +1,18 @@
+# Local secrets
+.env
+.env.*
+!.env.example
+
+# Java build output (Maven / Gradle)
+target/
+build/
+*.class
+
+# IDE settings
+.idea/
+*.iml
+.vscode/
+
+# Log files
+*.log
+logs/
